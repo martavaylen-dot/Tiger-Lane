@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Marketing - Tiger Lane</title>
+    <style>
+        :root { --bg-color: #0b0f19; --card-bg: rgba(30, 41, 59, 0.6); --accent: #f97316; --text-main: #f8fafc; --text-muted: #94a3b8; }
+        body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg-color); color: var(--text-main); padding-top: calc(env(safe-area-inset-top, 40px) + 30px); padding-bottom: env(safe-area-inset-bottom, 20px); }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-bottom: 40px; }
+        nav a { color: var(--text-main); text-decoration: none; font-weight: 600; padding: 12px 24px; border-radius: 30px; background: rgba(255, 255, 255, 0.05); transition: 0.3s; }
+        nav a:hover { background: var(--accent); transform: translateY(-3px); }
+        .card { background: var(--card-bg); border-radius: 24px; padding: 40px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(16px); animation: fadeInUp 0.5s ease-out; }
+        h1 { color: var(--accent); }
+        p { color: var(--text-muted); line-height: 1.7; font-size: 1.1em; margin-bottom: 20px; }
+        .story-box { border-left: 3px solid var(--accent); padding-left: 20px; margin: 30px 0; }
+        .roadmap-item { display: flex; align-items: center; margin-bottom: 15px; background: rgba(0,0,0,0.2); padding: 15px; border-radius: 12px; }
+        .roadmap-icon { font-size: 24px; margin-right: 15px; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="marketing.html" style="background: var(--accent);">Marketing</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="support.html">Support</a>
+        </nav>
+
+        <div class="card">
+            <h1>The Story Behind Tiger Lane</h1>
+            
+            <div class="story-box">
+                <p>Hi, I’m <strong>Marta Vaylen</strong>. I am a beginner developer, and Tiger Lane is a project into which I am pouring my heart and soul. My primary goal right now is to deliver genuine value to my users and learn how to create exceptional software.</p>
+            </div>
+
+            <p>At the moment, Tiger Lane is completely free. <strong>There are no paid features, no paywalls, and no subscriptions.</strong> I want you to experience the app, find it useful, and enjoy the mechanics I've built.</p>
+            
+            <p>Building high-quality apps takes an enormous amount of time, effort, and resources. Because I want to continue developing Tiger Lane and eventually turn my passion into a sustainable career, I plan to introduce premium features and subscriptions in the future. But my promise to you is this: the core value of the app will always remain, and any future paid features will be designed to enhance your experience, not restrict it.</p>
+
+            <h2 style="margin-top: 40px; color: white;">What's next?</h2>
+            
+            <div class="roadmap-item">
+                <div class="roadmap-icon">🌱</div>
+                <div><strong>Current Phase:</strong> Building the foundation, gathering feedback, and polishing the user experience.</div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-icon">🚀</div>
+                <div><strong>Next Steps:</strong> Adding highly requested features to bring even more value to your daily routine.</div>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-icon">💎</div>
+                <div><strong>Future:</strong> Introducing optional premium tools to support further development.</div>
+            </div>
+
+            <p style="margin-top: 30px;">Thank you for being part of this journey. Your support means the world to me!</p>
+        </div>
+    </div>
+</body>
+</html>
