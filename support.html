@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Support - Tiger Lane</title>
+    <style>
+        :root { --bg-color: #0b0f19; --card-bg: rgba(30, 41, 59, 0.6); --accent: #f97316; --text-main: #f8fafc; --text-muted: #94a3b8; }
+        body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg-color); color: var(--text-main); padding-top: calc(env(safe-area-inset-top, 40px) + 30px); padding-bottom: env(safe-area-inset-bottom, 20px); }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-bottom: 40px; }
+        nav a { color: var(--text-main); text-decoration: none; font-weight: 600; padding: 12px 24px; border-radius: 30px; background: rgba(255, 255, 255, 0.05); transition: 0.3s; }
+        nav a:hover { background: var(--accent); transform: translateY(-3px); }
+        .card { background: var(--card-bg); border-radius: 24px; padding: 40px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(16px); animation: fadeInUp 0.5s ease-out; text-align: center; }
+        h1 { color: var(--accent); margin-bottom: 10px; }
+        p { color: var(--text-muted); line-height: 1.7; font-size: 1.1em; margin-bottom: 30px; }
+        .email-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255,255,255,0.1); border: 2px solid var(--accent); color: white; text-decoration: none; padding: 15px 30px; border-radius: 30px; font-size: 1.2em; font-weight: bold; transition: all 0.3s; }
+        .email-btn:hover { background: var(--accent); box-shadow: 0 10px 20px rgba(249, 115, 22, 0.3); transform: translateY(-3px); }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="marketing.html">Marketing</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="support.html" style="background: var(--accent);">Support</a>
+        </nav>
+
+        <div class="card">
+            <h1>We are here to help!</h1>
+            <p>Found a bug? Have a suggestion? Or just want to say hi?<br>I am always open to feedback from Tiger Lane users to make the app even better.</p>
+            
+            <a href="mailto:martavaylen@gmail.com?subject=Tiger%20Lane%20Support" class="email-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                martavaylen@gmail.com
+            </a>
+            
+            <p style="margin-top: 30px; font-size: 0.9em;">I aim to respond to all inquiries within 24-48 hours.</p>
+        </div>
+    </div>
+</body>
+</html>
